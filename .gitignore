@@ -27,6 +27,24 @@ data/browser_profile/
 data/browser_profile_*/
 *.dmp
 
+# Local application state, credentials, and generated job data
+data/accounts.json
+data/creators.json
+data/auto_state.json
+data/ai_usage.json
+data/schedule.json
+data/server.log
+data/incidents/
+data/jobs/
+data/ui_backup_*/
+data/*secret*.json
+data/*token*.json
+data/*credential*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
 # System & OS Files
 .DS_Store
 Thumbs.db
